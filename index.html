@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedGuard AI — Runtime Safety Middleware for AI Outputs</title>
+    <meta
+      name="description"
+      content="MedGuard AI builds runtime output-governance middleware for high-risk AI systems."
+    />
+    <meta name="theme-color" content="#081423" />
+    <meta property="og:title" content="MedGuard AI — Runtime Safety Middleware for AI Outputs" />
+    <meta
+      property="og:description"
+      content="MedGuard AI builds runtime output-governance middleware for high-risk AI systems."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#hero">
+          <span class="brand-mark">M</span>
+          <span class="brand-copy">
+            <strong>MedGuard AI</strong>
+            <span>Runtime AI Output Governance</span>
+          </span>
+        </a>
+        <nav class="topnav">
+          <a href="#solution">Product</a>
+          <a href="#product">Package</a>
+          <a href="#status">Status</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero section" id="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">Working v0.1.0 prototype</span>
+            <h1>Runtime safety middleware for high-risk AI outputs</h1>
+            <p class="lead">
+              MedGuard AI helps AI builders control whether model outputs should be
+              allowed, constrained, abstained from, or escalated before they reach
+              users.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#solution">View Product Overview</a>
+              <a class="button button-secondary" href="#contact">Contact the Team</a>
+            </div>
+            <div class="hero-note">
+              <div>
+                <span class="metric-label">Positioning</span>
+                <strong>Standalone runtime governance middleware</strong>
+              </div>
+              <div>
+                <span class="metric-label">Current release</span>
+                <strong>Developer package v0.1.0</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="panel stack-panel">
+              <div class="mini-flow">
+                <div class="flow-chip">Input</div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-chip">AI Model</div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-chip emphasis">MedGuard Layer</div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-chip">User</div>
+              </div>
+
+              <div class="status-stack">
+                <article class="status-card green">
+                  <span class="status-dot"></span>
+                  <div>
+                    <strong>Green</strong>
+                    <p>Allow the response to pass through.</p>
+                  </div>
+                </article>
+                <article class="status-card yellow">
+                  <span class="status-dot"></span>
+                  <div>
+                    <strong>Yellow</strong>
+                    <p>Constrain the response before user view.</p>
+                  </div>
+                </article>
+                <article class="status-card red">
+                  <span class="status-dot"></span>
+                  <div>
+                    <strong>Red</strong>
+                    <p>Abstain from direct display or escalate for review.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="problem">
+          <div class="section-heading">
+            <span class="eyebrow muted">Problem</span>
+            <h2>AI models can sound confident even when trust signals are weak.</h2>
+            <p>
+              In high-risk workflows, the issue is not only whether a model can
+              produce an answer. The bigger question is whether that answer should be
+              shown to the user directly.
+            </p>
+          </div>
+          <div class="card-grid three">
+            <article class="panel info-card">
+              <h3>Overconfident outputs</h3>
+              <p>Polished responses can overstate certainty when evidence is incomplete.</p>
+            </article>
+            <article class="panel info-card">
+              <h3>Weak reliability signals</h3>
+              <p>Confidence alone is not enough when reliability and input quality are weak.</p>
+            </article>
+            <article class="panel info-card">
+              <h3>Unsafe user-facing communication</h3>
+              <p>Raw model outputs can reach users before governance is applied.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="solution">
+          <div class="section-heading">
+            <span class="eyebrow muted">Solution</span>
+            <h2>MedGuard separates raw model output from user-facing output.</h2>
+            <p>
+              MedGuard receives an upstream model’s raw output and trust signals, then
+              applies deterministic governance rules and controlled response templates.
+            </p>
+          </div>
+
+          <div class="panel flow-panel">
+            <div class="flow-track">
+              <div class="flow-node">Input</div>
+              <span>→</span>
+              <div class="flow-node">AI Model</div>
+              <span>→</span>
+              <div class="flow-node accent">MedGuard Layer</div>
+              <span>→</span>
+              <div class="flow-node">Controlled Response</div>
+              <span>→</span>
+              <div class="flow-node">User</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="how-it-works">
+          <div class="section-heading">
+            <span class="eyebrow muted">How it works</span>
+            <h2>Deterministic runtime governance in four steps.</h2>
+          </div>
+          <div class="steps-grid">
+            <article class="panel step-card">
+              <span class="step-index">01</span>
+              <h3>Receive raw model output</h3>
+              <p>Accept the upstream output before it becomes user-facing.</p>
+            </article>
+            <article class="panel step-card">
+              <span class="step-index">02</span>
+              <h3>Read trust signals</h3>
+              <p>Use confidence, reliability, input validity, and risk level.</p>
+            </article>
+            <article class="panel step-card">
+              <span class="step-index">03</span>
+              <h3>Apply governance rules</h3>
+              <p>Run deterministic decision logic against the normalized payload.</p>
+            </article>
+            <article class="panel step-card">
+              <span class="step-index">04</span>
+              <h3>Return controlled decision</h3>
+              <p>Allow, constrain, abstain from, or escalate before final display.</p>
+            </article>
+          </div>
+
+          <div class="decision-row">
+            <div class="decision-pill green">Green: allow</div>
+            <div class="decision-pill yellow">Yellow: constrain</div>
+            <div class="decision-pill red">Red: abstain or escalate</div>
+          </div>
+        </section>
+
+        <section class="section" id="product">
+          <div class="section-heading">
+            <span class="eyebrow muted">Product</span>
+            <h2>Designed as a lightweight Python middleware layer.</h2>
+          </div>
+
+          <div class="product-layout">
+            <div class="panel product-points">
+              <ul class="feature-list">
+                <li>Model-agnostic</li>
+                <li>Works after the model, before the user</li>
+                <li>Deterministic threshold rules in v1</li>
+                <li>Template-based controlled responses</li>
+                <li>Developer-friendly integration package</li>
+                <li>Docs, examples, and tests included</li>
+              </ul>
+            </div>
+
+            <div class="panel code-panel">
+              <div class="code-label">Python example</div>
+              <pre><code>from medguard import MedGuardEngine
+
+engine = MedGuardEngine()
+
+result = engine.evaluate({
+    "raw_model_output": "MORE CONCERNING PATTERN",
+    "confidence": 99.9,
+    "reliability": 67.7,
+    "input_validity": 91.0,
+    "risk_level": "high"
+})
+
+print(result.decision)
+print(result.final_response)</code></pre>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="use-cases">
+          <div class="section-heading">
+            <span class="eyebrow muted">Use cases</span>
+            <h2>Built for systems where user-facing AI outputs need a control boundary.</h2>
+            <p class="note">
+              Our first demo uses structured clinical-pattern interpretation, but
+              MedGuard is not a diagnosis model.
+            </p>
+          </div>
+          <div class="card-grid five">
+            <article class="panel use-card"><h3>Healthcare AI decision-support tools</h3></article>
+            <article class="panel use-card"><h3>Financial risk systems</h3></article>
+            <article class="panel use-card"><h3>Insurance automation</h3></article>
+            <article class="panel use-card"><h3>Government service AI</h3></article>
+            <article class="panel use-card"><h3>Enterprise LLM assistants</h3></article>
+          </div>
+        </section>
+
+        <section class="section" id="differentiation">
+          <div class="section-heading">
+            <span class="eyebrow muted">Differentiation</span>
+            <h2>Not another model. A control layer around existing models.</h2>
+          </div>
+          <div class="panel compare-panel">
+            <ul class="compare-list">
+              <li>Prompt-only guardrails guide behavior; MedGuard enforces a runtime decision layer.</li>
+              <li>Model monitoring observes systems; MedGuard controls what reaches the user.</li>
+              <li>Human review is slow; MedGuard can automatically escalate only when needed.</li>
+              <li>Existing models can stay the same.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section" id="status">
+          <div class="dual-grid">
+            <div>
+              <div class="section-heading left">
+                <span class="eyebrow muted">Current stage</span>
+                <h2>Built as a serious v0.1.0 developer package.</h2>
+                <p>
+                  MedGuard AI is currently pre-revenue and pre-customer, with a
+                  working v0.1.0 middleware prototype, documentation, examples, and
+                  tests. We are seeking early technical reviewers and pilot
+                  collaborators.
+                </p>
+              </div>
+            </div>
+
+            <div class="panel roadmap-panel">
+              <span class="eyebrow muted">What we want to build next</span>
+              <ul class="roadmap-list">
+                <li>Validate with AI builders in high-risk domains</li>
+                <li>Refine policy profiles and adapters</li>
+                <li>Build developer documentation and hosted demos</li>
+                <li>Prepare pilot integrations</li>
+                <li>Move toward incorporation and commercial launch</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contact">
+          <div class="dual-grid contact-grid">
+            <div class="section-heading left">
+              <span class="eyebrow muted">Contact</span>
+              <h2>Interested in safer AI deployment?</h2>
+              <p>
+                Use the form to draft an introduction email to the MedGuard AI team.
+                Founder contact details are listed below.
+              </p>
+            </div>
+
+            <form
+              class="panel contact-form"
+              id="contact-form"
+              action="https://formsubmit.io/send/zaidhk001@gmail.com"
+              method="POST"
+            >
+              <input type="hidden" name="_redirect" id="form-redirect" value="" />
+              <input type="text" name="_formsubmit_id" class="honeypot" tabindex="-1" autocomplete="off" />
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea
+                  name="message"
+                  rows="5"
+                  placeholder="Tell us about your AI deployment workflow."
+                  required
+                ></textarea>
+              </label>
+              <button class="button button-primary" type="submit">Contact the Team</button>
+              <p class="form-hint" id="form-hint">
+                Messages are sent to zaidhk001@gmail.com through a hosted form
+                service. The first live submission may require confirming the inbox
+                activation email.
+              </p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <strong>MedGuard AI</strong>
+          <span>Runtime AI Output Governance</span>
+          <span>Founder: Zaid Hasan Khan</span>
+        </div>
+        <div class="footer-links">
+          <span>Contact: zaidhk001@gmail.com</span>
+          <a href="https://www.linkedin.com/in/zaidhk001" target="_blank" rel="noreferrer">
+            LinkedIn: www.linkedin.com/in/zaidhk001
+          </a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
