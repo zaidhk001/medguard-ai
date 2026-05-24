@@ -1,0 +1,3 @@
+# Runtime dependencies for the standalone MedGuard package.
+# Install the package itself with:
+# pip install -e .

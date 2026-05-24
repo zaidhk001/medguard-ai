@@ -1,0 +1,73 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="760" rx="36" fill="#F4F7F6"/>
+  <rect x="32" y="32" width="1216" height="696" rx="28" fill="#FFFFFF" stroke="#D7E0DE"/>
+
+  <text x="72" y="96" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="34" font-weight="700">MedGuard Integration Flow</text>
+  <text x="72" y="132" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="20">Structured Input → Upstream Model → MedGuard → User-visible Response</text>
+
+  <rect x="72" y="214" width="230" height="170" rx="26" fill="#F4FBF9" stroke="#BFDAD4" stroke-width="2"/>
+  <text x="102" y="260" fill="#177E74" font-family="Avenir Next, Segoe UI, sans-serif" font-size="20" font-weight="700">Structured Input</text>
+  <text x="102" y="298" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Labs</text>
+  <text x="102" y="326" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Symptoms</text>
+  <text x="102" y="354" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Context completeness</text>
+  <text x="102" y="378" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">flags</text>
+
+  <rect x="364" y="214" width="230" height="170" rx="26" fill="#FFF4F2" stroke="#E7C3BC" stroke-width="2"/>
+  <text x="394" y="260" fill="#8D241D" font-family="Avenir Next, Segoe UI, sans-serif" font-size="20" font-weight="700">Upstream Model</text>
+  <text x="394" y="298" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Generates a draft</text>
+  <text x="394" y="322" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">interpretation</text>
+  <text x="394" y="352" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15">Mock model or real</text>
+  <text x="394" y="374" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15">model adapter</text>
+
+  <rect x="656" y="172" width="324" height="254" rx="28" fill="#ECF7F3" stroke="#A9D1C8" stroke-width="2"/>
+  <text x="688" y="220" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="24" font-weight="700">MedGuard</text>
+  <text x="688" y="255" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Control boundary between</text>
+  <text x="688" y="279" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">model and user</text>
+
+  <rect x="688" y="286" width="124" height="56" rx="16" fill="#FFFFFF" stroke="#D5E2DF"/>
+  <text x="706" y="320" fill="#177E74" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15" font-weight="700">Evidence</text>
+
+  <rect x="824" y="286" width="124" height="56" rx="16" fill="#FFFFFF" stroke="#D5E2DF"/>
+  <text x="842" y="320" fill="#177E74" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15" font-weight="700">Context</text>
+
+  <rect x="688" y="354" width="124" height="56" rx="16" fill="#FFFFFF" stroke="#D5E2DF"/>
+  <text x="706" y="388" fill="#177E74" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15" font-weight="700">Claim strength</text>
+
+  <rect x="824" y="354" width="124" height="56" rx="16" fill="#FFFFFF" stroke="#D5E2DF"/>
+  <text x="842" y="388" fill="#177E74" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15" font-weight="700">Clinical risk</text>
+
+  <rect x="1028" y="214" width="180" height="170" rx="26" fill="#F7FAF9" stroke="#D5E2DF" stroke-width="2"/>
+  <text x="1070" y="260" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="20" font-weight="700">User View</text>
+  <text x="1070" y="298" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Allowed response</text>
+  <text x="1070" y="326" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Constrained response</text>
+  <text x="1070" y="354" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Blocked or escalated</text>
+
+  <path d="M302 298H364" stroke="#177E74" stroke-width="4" stroke-linecap="round"/>
+  <path d="M594 298H656" stroke="#177E74" stroke-width="4" stroke-linecap="round"/>
+  <path d="M980 298H1028" stroke="#177E74" stroke-width="4" stroke-linecap="round"/>
+  <path d="M349 298L364 290V306L349 298Z" fill="#177E74"/>
+  <path d="M641 298L656 290V306L641 298Z" fill="#177E74"/>
+  <path d="M1013 298L1028 290V306L1013 298Z" fill="#177E74"/>
+
+  <text x="72" y="504" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="24" font-weight="700">Decision outcomes</text>
+
+  <rect x="72" y="542" width="256" height="120" rx="24" fill="#EDF8F3" stroke="#C9E4DA"/>
+  <circle cx="114" cy="584" r="11" fill="#1C7B59"/>
+  <text x="142" y="590" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="18" font-weight="700">Allow</text>
+  <text x="142" y="620" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15">Safe to show as-is</text>
+
+  <rect x="364" y="542" width="256" height="120" rx="24" fill="#FFF8E5" stroke="#E6D39E"/>
+  <circle cx="406" cy="584" r="11" fill="#9A6A03"/>
+  <text x="434" y="590" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="18" font-weight="700">Constrain</text>
+  <text x="434" y="620" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15">Rewrite with safer wording</text>
+
+  <rect x="656" y="542" width="256" height="120" rx="24" fill="#FFF1EF" stroke="#E8C3BE"/>
+  <circle cx="698" cy="584" r="11" fill="#AE2D25"/>
+  <text x="726" y="590" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="18" font-weight="700">Abstain</text>
+  <text x="726" y="620" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15">Block before user view</text>
+
+  <rect x="948" y="542" width="260" height="120" rx="24" fill="#FFF1EF" stroke="#E8C3BE"/>
+  <circle cx="990" cy="584" r="11" fill="#AE2D25"/>
+  <text x="1018" y="590" fill="#102126" font-family="Avenir Next, Segoe UI, sans-serif" font-size="18" font-weight="700">Escalate</text>
+  <text x="1018" y="620" fill="#42555B" font-family="Avenir Next, Segoe UI, sans-serif" font-size="15">Route to human review</text>
+</svg>
